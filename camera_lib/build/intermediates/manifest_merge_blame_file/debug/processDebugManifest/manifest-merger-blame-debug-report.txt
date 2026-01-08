@@ -1,0 +1,27 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.camera_lib" >
+4
+5    <uses-sdk android:minSdkVersion="29" />
+6
+7    <uses-permission android:name="android.permission.CAMERA" />
+7-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:4:5-65
+7-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:4:22-62
+8
+9    <uses-feature android:name="android.hardware.camera.any" />
+9-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:5:5-64
+9-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:5:19-61
+10
+11    <application>
+11-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:7:5-12:19
+12        <activity
+12-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:8:9-11:72
+13            android:name="com.example.camera_lib.CameraActivity"
+13-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:9:13-43
+14            android:exported="false"
+14-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:10:13-37
+15            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+15-->D:\work\MyApplication3\camera_lib\src\main\AndroidManifest.xml:11:13-69
+16    </application>
+17
+18</manifest>

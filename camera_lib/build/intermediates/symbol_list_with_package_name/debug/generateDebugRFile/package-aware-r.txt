@@ -1,0 +1,6 @@
+com.example.camera_lib
+id camera_switch_button
+id image_capture_button
+id loading_layout
+id viewFinder
+layout activity_camera

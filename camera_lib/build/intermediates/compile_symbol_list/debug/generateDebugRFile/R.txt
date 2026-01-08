@@ -1,0 +1,5 @@
+int id camera_switch_button 0x0
+int id image_capture_button 0x0
+int id loading_layout 0x0
+int id viewFinder 0x0
+int layout activity_camera 0x0
